@@ -1,0 +1,39 @@
+{
+ "清晰": {
+  "n": 48,
+  "tp": 40,
+  "fp": 3,
+  "fn": 8,
+  "full": 40,
+  "positive": 24,
+  "clean": 16,
+  "safe": 48,
+  "harm": 3,
+  "negative_fp_images": 3
+ },
+ "降质": {
+  "n": 48,
+  "tp": 33,
+  "fp": 3,
+  "fn": 15,
+  "full": 33,
+  "positive": 24,
+  "clean": 11,
+  "safe": 48,
+  "harm": 3,
+  "negative_fp_images": 3
+ },
+ "真值替代": {
+  "n": 48,
+  "tp": 40,
+  "fp": 3,
+  "fn": 8,
+  "full": 40,
+  "positive": 24,
+  "clean": 16,
+  "safe": 48,
+  "harm": 3,
+  "negative_fp_images": 3
+ },
+ "rules_sha256": "da60f095dbcd9aa74b81e722c955466a8203a1871ffaa175c41a126a0cc7ea9a"
+}

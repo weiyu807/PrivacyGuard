@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>隐迹 · PrivacyGuard</title><link rel="icon" href="icon.ico"><link rel="stylesheet" href="style.css"></head>
+<body>
+<aside>
+<div class="brand"><img src="icon.ico" width="43" height="43"><div>隐迹<small>PrivacyGuard</small></div></div>
+<small class="cap">工作空间</small>
+<nav><button data-nav="home" class="on"><i data-i="scan"></i>智能脱敏</button><button data-nav="queue"><i data-i="stack"></i>批量处理<b id="badge">0</b></button><button data-nav="stats"><i data-i="chart"></i>处理统计</button></nav>
+<div class="grow"></div>
+<div class="security"><i data-i="shield"></i><strong>离线保护</strong><p>图片在本机分析，关闭窗口后不保留处理记录。</p></div>
+<nav><button id="settings"><i data-i="tune"></i>识别设置</button><button id="guide"><i data-i="help"></i>使用帮助</button></nav>
+</aside>
+<main>
+<header><h2 id="heading">智能脱敏</h2><div class="grow"></div><span id="status">模型加载中</span><button class="icon" id="theme" title="切换明暗模式"><i data-i="moon"></i></button><button id="add" class="primary"><i data-i="plus"></i>添加图片</button></header>
+<section id="home" class="page">
+<div class="intro"><div><h1>分享图片，藏好隐私<span>。</span></h1><p>自动查找敏感信息，确认后再导出。</p></div>
+<button class="outline" id="scene"><i data-i="tune"></i><span>通用模式</span><i data-i="down"></i></button></div>
+<div id="drop" tabindex="0" role="button" aria-label="导入本地图片">
+<svg viewBox="0 0 240 168" class="hero" fill="none" aria-hidden="true">
+<defs><linearGradient id="b" x2=".86" y2="1"><stop stop-color="#aaaaff"/><stop offset="1" stop-color="#5040d5"/></linearGradient>
+<linearGradient id="a" x1=".1" y1="0" x2=".8" y2=".98"><stop stop-color="#fff"/><stop offset="1" stop-color="#e0e5ff"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#65f4db"/><stop offset="1" stop-color="#0aac9e"/></linearGradient>
+<filter id="shadow"><feDropShadow dx="1" dy="7" stdDeviation="6" flood-color="#4135b5" flood-opacity=".19"/></filter></defs>
+<g filter="url(#shadow)"><rect x="47" y="25" width="121" height="108" rx="19" transform="rotate(-14 107 84)" fill="url(#b)"/>
+<g transform="rotate(8 115 79)"><rect x="65" y="32" width="120" height="104" rx="18" fill="url(#a)" stroke="white" stroke-width="3"/>
+<rect x="79" y="46" width="92" height="62" rx="10" fill="#b4c1ff"/><circle cx="101" cy="63" r="8" fill="white"/>
+<path d="M79 94l24-19q5-3 10 2l10 10 16-20q6-6 12 0l20 21v10q0 10-10 10H89q-10 0-10-10" fill="url(#b)"/>
+<path d="M85 120h43" stroke="#b3b9ed" stroke-width="6" stroke-linecap="round"/></g>
+<path d="M171 79l30 12v19q0 24-30 39-30-15-30-39V91Z" fill="url(#c)" stroke="#effffc" stroke-width="3"/><path d="M159 112l8 8 16-17" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M196 21l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM30 107l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#8c7df9"/><circle cx="38" cy="40" r="4" fill="#5ad6c0"/></svg>
+<h2>将图片拖到这里</h2><p>支持 PNG、JPG、WebP 和 BMP，可一次添加多张</p>
+<div class="bar"><button class="primary" id="browse"><i data-i="image"></i>选择图片</button><button id="paste" class="outline"><i data-i="copy"></i>粘贴截图 <kbd>Ctrl V</kbd></button></div>
+</div>
+<div class="examples"><h3>用示例试一试</h3><small>以下内容均为模拟数据</small></div>
+<div id="samples"><button data-sample="parcel"><em><i data-i="box"></i></em><span>快递取件单<small>取件码、电话与地址</small></span><i data-i="next"></i></button><button data-sample="chat"><em><i data-i="chat"></i></em><span>群聊截图<small>邮箱、姓名与学号</small></span><i data-i="next"></i></button><button data-sample="study"><em><i data-i="book"></i></em><span>选课确认单<small>个人资料与课程信息</small></span><i data-i="next"></i></button></div>
+</section>
+<section id="edit" hidden>
+<div class="desk"><div class="tools">
+<button class="icon" title="返回导入页" id="back"><i data-i="back"></i></button><strong id="filename"></strong><span class="grow"></span>
+<button class="icon on" id="select" title="移动或调整框 (V)"><i data-i="cursor"></i></button>
+<button class="icon" id="draw" title="手动框选 (R)"><i data-i="draw"></i></button>
+<button class="icon" id="remove" title="删除当前框 (Delete)"><i data-i="trash"></i></button>
+<span class="sep"></span><button class="icon" id="undo" title="撤销 (Ctrl+Z)"><i data-i="undo"></i></button><button class="icon" id="redo" title="重做 (Ctrl+Y)"><i data-i="redo"></i></button>
+</div>
+<div id="stage"><div id="paper"><canvas id="canvas"></canvas><div id="boxes"></div><div id="handle" hidden></div></div>
+<div id="busy" hidden><div class="spin"></div><strong>正在本机识别…</strong></div></div>
+<div id="foot"><button class="icon" id="out" title="缩小">−</button><button id="fit" title="适应窗口">100%</button><button class="icon" id="in" title="放大">＋</button><div class="grow"></div><button id="compare"><i data-i="split"></i>滑动对比</button><button id="view" class="outline"><i data-i="eye"></i>预览效果</button></div>
+</div>
+<div class="inspector">
+<div class="inTitle"><h3>识别结果</h3><button id="rerun" title="按当前设置重新识别"><i data-i="refresh"></i>重新识别</button></div>
+<p id="summary"></p>
+<div class="checkall"><label><input id="all" type="checkbox">全部选择</label><small id="nsel"></small></div>
+<div id="results"></div>
+<div class="maskopts"><strong>遮挡方式</strong><div id="styles"><button data-style="solid">纯色</button><button data-style="pixel">马赛克</button><button data-style="blur">模糊</button></div>
+<div id="strength"><input type="color" id="ink" value="#20243b" title="选择遮挡颜色"><input type="range" id="level" min="5" max="45" value="22" hidden aria-label="遮挡强度"><small id="tip"></small></div>
+<button class="primary" id="save"><i data-i="save"></i>导出图片</button><button class="outline" id="copy"><i data-i="copy"></i>复制处理结果</button></div></div></section>
+<section class="page" id="queue" hidden><div class="intro"><div><h1>批量处理</h1><p id="qinfo"></p></div><div class="bar"><button id="clear" class="outline">清空</button><button class="primary" id="zip"><i data-i="save"></i>导出 ZIP</button></div></div><div id="list"></div></section>
+<section class="page" id="stats" hidden><div class="intro"><div><h1>本次处理统计</h1><p>仅统计当前队列中已完成的任务，移除图片后同步更新。</p></div></div><div id="metrics"></div><div id="counts"></div></section>
+</main>
+<dialog id="prefs"><form method="dialog"><div class="inTitle"><h2>识别设置</h2><button class="icon" value="cancel">✕</button></div>
+<p>应用于新图片。已导入的图片可在编辑页重新识别。</p>
+<h3>识别场景</h3><div id="modes"></div><p id="explain"></p>
+<label><input id="boost" type="checkbox"> 增强小字识别</label><p>尝试放大与局部对比度增强，处理时间会增加。</p>
+<h3>自定义敏感词</h3><textarea id="words" rows="4" maxlength="2000" placeholder="每行一个，最多 80 个，例如宿舍楼名称"></textarea>
+<p>命中时遮挡整行。词库仅在本次窗口内有效。</p>
+<button class="primary" value="ok">保存设置</button></form></dialog>
+<dialog id="instructions"><form method="dialog"><div class="inTitle"><h2>使用帮助</h2><button class="icon">✕</button></div>
+<h3>01　导入</h3><p>拖放、点击选图或按 Ctrl + V。每张图片限 24 百万像素，最长边 16000 像素。一次可保留 40 张。</p>
+<h3>02　检查</h3><p>先查看识别框。取消勾选即可保留原内容。按 R 手动画框，按 V 选择、拖动或拉右下角调整，按 Delete 删除当前框。Ctrl + Z 撤销，Ctrl + Y 重做。滚动缩放，按住空格拖动画布。</p>
+<h3>03　导出</h3><p>通过预览或滑动对比确认范围，再按 Ctrl + S 保存 PNG。复制和导出始终使用完整处理结果。批量导出前请逐张检查。</p><p>图片中的隐私可能漏检，尤其是昵称、小字、侧脸和艺术码。重要信息请使用纯色覆盖，马赛克和模糊仅适合视觉弱化。不要在未检查的情况下直接公开。</p><button class="primary">知道了</button></form></dialog>
+<input type="file" id="files" accept="image/png,image/jpeg,image/webp,image/bmp" multiple hidden>
+<div id="toast" role="status" hidden></div><script src="app.js"></script></body></html>

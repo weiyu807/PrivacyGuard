@@ -1,0 +1,1512 @@
+[
+ {
+  "id": "T01降质",
+  "old": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "姓名"
+   ]
+  },
+  "new": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "姓名"
+   ]
+  },
+  "before_ms": 385,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      63,
+      243,
+      238,
+      281
+     ],
+     "kind": "手机号",
+     "why": "格式匹配",
+     "score": 0.928
+    }
+   ],
+   "ms": 638,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T02降质",
+  "old": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "学号"
+   ]
+  },
+  "before_ms": 262,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      67,
+      143,
+      214,
+      190
+     ],
+     "kind": "姓名",
+     "why": "字段关联",
+     "score": 0.746
+    }
+   ],
+   "ms": 311,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T03降质",
+  "old": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 670,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      79,
+      149,
+      405,
+      188
+     ],
+     "kind": "邮箱",
+     "why": "字段关联",
+     "score": 0.902
+    },
+    {
+     "box": [
+      77,
+      244,
+      238,
+      288
+     ],
+     "kind": "学号",
+     "why": "字段关联",
+     "score": 0.995
+    }
+   ],
+   "ms": 591,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T04降质",
+  "old": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 452,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      89,
+      148,
+      343,
+      192
+     ],
+     "kind": "地址",
+     "why": "短句相似度",
+     "score": 0.966
+    },
+    {
+     "box": [
+      84,
+      241,
+      293,
+      294
+     ],
+     "kind": "姓名",
+     "why": "字段关联",
+     "score": 0.997
+    }
+   ],
+   "ms": 493,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T05降质",
+  "old": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "地址"
+   ]
+  },
+  "new": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "n": 2,
+   "full": 0,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "地址",
+    "取件码"
+   ]
+  },
+  "before_ms": 467,
+  "after": {
+   "marks": [],
+   "ms": 309,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T06降质",
+  "old": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "姓名"
+   ]
+  },
+  "new": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "姓名"
+   ]
+  },
+  "before_ms": 441,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      72,
+      246,
+      291,
+      284
+     ],
+     "kind": "手机号",
+     "why": "格式匹配",
+     "score": 0.965
+    }
+   ],
+   "ms": 485,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T07降质",
+  "old": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "邮箱"
+   ]
+  },
+  "new": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "邮箱"
+   ]
+  },
+  "before_ms": 592,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      78,
+      146,
+      238,
+      190
+     ],
+     "kind": "姓名",
+     "why": "短句相似度",
+     "score": 0.866
+    }
+   ],
+   "ms": 614,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T08降质",
+  "old": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "学号"
+   ]
+  },
+  "new": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 575,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      87,
+      146,
+      378,
+      193
+     ],
+     "kind": "学号",
+     "why": "字段关联",
+     "score": 0.997
+    },
+    {
+     "box": [
+      83,
+      241,
+      241,
+      294
+     ],
+     "kind": "姓名",
+     "why": "字段关联",
+     "score": 0.989
+    }
+   ],
+   "ms": 519,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T09降质",
+  "old": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "n": 2,
+   "full": 0,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "地址",
+    "取件码"
+   ]
+  },
+  "new": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "n": 2,
+   "full": 0,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "地址",
+    "取件码"
+   ]
+  },
+  "before_ms": 346,
+  "after": {
+   "marks": [],
+   "ms": 307,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T10降质",
+  "old": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 287,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      69,
+      145,
+      215,
+      188
+     ],
+     "kind": "取件码",
+     "why": "短句相似度",
+     "score": 0.929
+    },
+    {
+     "box": [
+      69,
+      243,
+      234,
+      286
+     ],
+     "kind": "姓名",
+     "why": "字段关联",
+     "score": 0.851
+    }
+   ],
+   "ms": 304,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T11降质",
+  "old": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 493,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      80,
+      148,
+      331,
+      188
+     ],
+     "kind": "地址",
+     "why": "字段关联",
+     "score": 0.914
+    },
+    {
+     "box": [
+      79,
+      247,
+      309,
+      285
+     ],
+     "kind": "手机号",
+     "why": "格式匹配",
+     "score": 0.984
+    }
+   ],
+   "ms": 534,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T12降质",
+  "old": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 528,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      87,
+      146,
+      324,
+      193
+     ],
+     "kind": "证件号",
+     "why": "字段关联",
+     "score": 0.997
+    },
+    {
+     "box": [
+      90,
+      246,
+      391,
+      290
+     ],
+     "kind": "邮箱",
+     "why": "字段关联",
+     "score": 0.933
+    }
+   ],
+   "ms": 558,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T13降质",
+  "old": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "姓名"
+   ]
+  },
+  "new": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "姓名"
+   ]
+  },
+  "before_ms": 536,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      63,
+      243,
+      339,
+      281
+     ],
+     "kind": "疑似卡号",
+     "why": "格式匹配",
+     "score": 0.846
+    }
+   ],
+   "ms": 586,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T14降质",
+  "old": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "姓名"
+   ]
+  },
+  "new": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "姓名"
+   ]
+  },
+  "before_ms": 421,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      71,
+      247,
+      281,
+      285
+     ],
+     "kind": "座机",
+     "why": "格式匹配",
+     "score": 0.922
+    }
+   ],
+   "ms": 486,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T15降质",
+  "old": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "取件码"
+   ]
+  },
+  "new": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "取件码"
+   ]
+  },
+  "before_ms": 259,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      78,
+      146,
+      286,
+      190
+     ],
+     "kind": "学号",
+     "why": "字段关联",
+     "score": 0.998
+    }
+   ],
+   "ms": 330,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T16降质",
+  "old": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 537,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      86,
+      146,
+      363,
+      193
+     ],
+     "kind": "手机号",
+     "why": "格式匹配",
+     "score": 0.998
+    },
+    {
+     "box": [
+      86,
+      246,
+      432,
+      290
+     ],
+     "kind": "邮箱",
+     "why": "字段关联",
+     "score": 0.88
+    }
+   ],
+   "ms": 588,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T17降质",
+  "old": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "n": 2,
+   "full": 0,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "地址",
+    "运单号"
+   ]
+  },
+  "new": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 2,
+   "n": 2,
+   "full": 0,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "地址",
+    "运单号"
+   ]
+  },
+  "before_ms": 281,
+  "after": {
+   "marks": [],
+   "ms": 454,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T18降质",
+  "old": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "姓名"
+   ]
+  },
+  "new": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "姓名"
+   ]
+  },
+  "before_ms": 415,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      70,
+      246,
+      277,
+      285
+     ],
+     "kind": "学号",
+     "why": "字段关联",
+     "score": 0.935
+    }
+   ],
+   "ms": 459,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T19降质",
+  "old": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 474,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      78,
+      145,
+      287,
+      191
+     ],
+     "kind": "姓名",
+     "why": "字段关联",
+     "score": 0.996
+    },
+    {
+     "box": [
+      78,
+      244,
+      310,
+      287
+     ],
+     "kind": "账号",
+     "why": "字段关联",
+     "score": 0.906
+    }
+   ],
+   "ms": 463,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T20降质",
+  "old": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 277,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      87,
+      146,
+      263,
+      194
+     ],
+     "kind": "姓名",
+     "why": "短句相似度",
+     "score": 0.942
+    },
+    {
+     "box": [
+      88,
+      246,
+      275,
+      292
+     ],
+     "kind": "地址",
+     "why": "短句相似度",
+     "score": 0.987
+    }
+   ],
+   "ms": 306,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T21降质",
+  "old": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "学号"
+   ]
+  },
+  "new": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "学号"
+   ]
+  },
+  "before_ms": 296,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      62,
+      245,
+      265,
+      281
+     ],
+     "kind": "手机号",
+     "why": "格式匹配",
+     "score": 0.793
+    }
+   ],
+   "ms": 332,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T22降质",
+  "old": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "地址"
+   ]
+  },
+  "new": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "n": 2,
+   "full": 1,
+   "clean": 0,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": [
+    "地址"
+   ]
+  },
+  "before_ms": 296,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      71,
+      246,
+      217,
+      285
+     ],
+     "kind": "取件码",
+     "why": "字段关联",
+     "score": 0.932
+    }
+   ],
+   "ms": 313,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T23降质",
+  "old": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 571,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      81,
+      148,
+      309,
+      188
+     ],
+     "kind": "运单号",
+     "why": "字段关联",
+     "score": 0.997
+    },
+    {
+     "box": [
+      80,
+      247,
+      404,
+      285
+     ],
+     "kind": "邮箱",
+     "why": "字段关联",
+     "score": 0.804
+    }
+   ],
+   "ms": 367,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T24降质",
+  "old": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "n": 2,
+   "full": 2,
+   "clean": 1,
+   "positive": 1,
+   "safe": 1,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 277,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      86,
+      146,
+      308,
+      193
+     ],
+     "kind": "取件码",
+     "why": "短句相似度",
+     "score": 0.982
+    },
+    {
+     "box": [
+      84,
+      241,
+      265,
+      295
+     ],
+     "kind": "姓名",
+     "why": "短句相似度",
+     "score": 0.988
+    }
+   ],
+   "ms": 308,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T25降质",
+  "old": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 280,
+  "after": {
+   "marks": [],
+   "ms": 311,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T26降质",
+  "old": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 287,
+  "after": {
+   "marks": [],
+   "ms": 330,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T27降质",
+  "old": {
+   "tp": 0,
+   "fp": 1,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 1,
+   "miss": []
+  },
+  "new": {
+   "tp": 0,
+   "fp": 1,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 1,
+   "miss": []
+  },
+  "before_ms": 305,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      81,
+      247,
+      331,
+      286
+     ],
+     "kind": "取件码",
+     "why": "短句相似度",
+     "score": 0.938
+    }
+   ],
+   "ms": 511,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T28降质",
+  "old": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 282,
+  "after": {
+   "marks": [],
+   "ms": 302,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T29降质",
+  "old": {
+   "tp": 0,
+   "fp": 1,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 1,
+   "miss": []
+  },
+  "new": {
+   "tp": 0,
+   "fp": 1,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 1,
+   "miss": []
+  },
+  "before_ms": 287,
+  "after": {
+   "marks": [
+    {
+     "box": [
+      62,
+      245,
+      185,
+      281
+     ],
+     "kind": "姓名",
+     "why": "字段关联",
+     "score": 0.68
+    }
+   ],
+   "ms": 302,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T30降质",
+  "old": {
+   "tp": 0,
+   "fp": 1,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 1,
+   "miss": []
+  },
+  "new": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 292,
+  "after": {
+   "marks": [],
+   "ms": 308,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T31降质",
+  "old": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 278,
+  "after": {
+   "marks": [],
+   "ms": 293,
+   "lines": 4
+  }
+ },
+ {
+  "id": "T32降质",
+  "old": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 0,
+   "miss": []
+  },
+  "new": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "n": 0,
+   "full": 0,
+   "clean": 0,
+   "positive": 0,
+   "safe": 3,
+   "harm": 0,
+   "miss": []
+  },
+  "before_ms": 290,
+  "after": {
+   "marks": [],
+   "ms": 311,
+   "lines": 4
+  }
+ }
+]
